@@ -33,6 +33,7 @@ Here is my CVE list: [CVEs of BoCheng Xiang](https://github.com/crisprss/CVEs)
   </div>
 
   <div class="news-scroll__viewport" tabindex="0" aria-label="Scrollable news list" markdown="1">
+- <time class="news-card__date" datetime="2026-12">Dec 2026</time> 🎉 One paper accepted by <strong>ICLR 2027</strong>. shout out to Dr.Fengyu!!
 - <time class="news-card__date" datetime="2026-11">Nov 2026</time> 🎉 Very honored to have a talk in <a href="https://hexhive.epfl.ch/">HexHive Team</a> at EPFL!
 - <time class="news-card__date" datetime="2026-10">Oct 2026</time> 🎉 One talk about TrustInstaller Service LPE in Windows accepted by <strong>PoC 2026</strong>! See you in Seoul, South Korea! [[Talk Abstract](https://powerofcommunity.net/talk/2026/trustfall)]
 - <time class="news-card__date" datetime="2026-09">Sep 2026</time> 🎉 I am so honored to have been selected for the <a href="https://www.sigsac.org/ccs/CCS2026/call-for/call-for-young-scholars-development-program.html">ACM CCS 2026 Young Scholars Development Program (YSDP)</a>.
